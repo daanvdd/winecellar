@@ -1,6 +1,6 @@
 // Service worker: network-first met cache-fallback.
 // ⚠️ Verhoog CACHE_NAME bij ELKE deploy, anders blijven mobiele gebruikers oude versies zien.
-const CACHE_NAME = 'wijnkelder-v1';
+const CACHE_NAME = 'wijnkelder-v2';
 
 const SHELL = [
   '/',
