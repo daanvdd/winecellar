@@ -1,6 +1,6 @@
 # Wijnkelder
 
-Installeerbare, mobielvriendelijke wijnkelder-tracker (PWA) met foto-herkenning van etiketten en kassabonnen,
+Installeerbare, mobiel-vriendelijke wijnkelder-tracker (PWA) met foto-herkenning van etiketten en kassabonnen,
 een sommelier die uit je éígen voorraad kiest, en automatische research-verrijking per wijn.
 Vanilla JS met native ES modules — geen framework, geen build-stap. De volledige specificatie staat in
 [`docs/BUILD_GUIDE.nl.md`](docs/BUILD_GUIDE.nl.md).
